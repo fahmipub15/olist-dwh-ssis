@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost.OlistStaging"
+  DTS:DTSID="{08C17B8E-F545-4184-B014-3CF938719379}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=OlistStaging;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-OlistETL-{08C17B8E-F545-4184-B014-3CF938719379}localhost.OlistStaging;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
