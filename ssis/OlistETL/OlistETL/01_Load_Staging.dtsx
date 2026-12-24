@@ -11,8 +11,8 @@
   DTS:LocaleID="14345"
   DTS:ObjectName="01_Load_Staging"
   DTS:PackageType="5"
-  DTS:VersionBuild="27"
-  DTS:VersionGUID="{F32CF323-612E-47DF-8DCC-1CFC5363D8D4}">
+  DTS:VersionBuild="34"
+  DTS:VersionGUID="{201B45B1-68B9-4F11-B019-8069086E267A}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -114,6 +114,71 @@
               DTS:TextQualified="True"
               DTS:ObjectName="customer_state"
               DTS:DTSID="{307CA0E8-BF82-429A-9C67-21F7A0B22053}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FF_Geolocation]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{805C0889-9B44-40F8-A1BE-D272CB69C489}"
+      DTS:ObjectName="FF_Geolocation">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="14345"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x0022_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="D:\Learning\ETL\olist-dwh-ssis\data\olist_geolocation_dataset.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="10"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="&quot;geolocation_zip_code_prefix&quot;"
+              DTS:DTSID="{E81B4D65-F8FB-4EC0-8348-624E4DDEBA7C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="&quot;geolocation_lat&quot;"
+              DTS:DTSID="{E637B751-15B1-43C5-B7E9-942A26A24B08}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="&quot;geolocation_lng&quot;"
+              DTS:DTSID="{9821D765-CA91-451B-B3B7-E331644E1CD1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="&quot;geolocation_city&quot;"
+              DTS:DTSID="{23442B5E-A98D-4272-BCF6-A1BC44EFA08E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000A_"
+              DTS:MaximumWidth="10"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="&quot;geolocation_state&quot;"
+              DTS:DTSID="{A6229A57-66D6-4C19-BA18-2890A641B77E}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -354,6 +419,89 @@
               DTS:TextQualified="True"
               DTS:ObjectName="payment_value"
               DTS:DTSID="{35606531-CBEC-410B-9EC2-4E4BFF7FCED5}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FF_Order_reviews]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{4F961C98-58C5-4300-AEB9-71263AC5B0C5}"
+      DTS:ObjectName="FF_Order_reviews">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="14345"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x0022_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="D:\Learning\ETL\olist-dwh-ssis\data\olist_order_reviews_dataset.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="review_id"
+              DTS:DTSID="{AF9E2C60-8988-4201-B5F8-08823E4AE19D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="order_id"
+              DTS:DTSID="{7977D8A2-3DA2-4D8B-B5A3-17B92F4DB5EF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="10"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="review_score"
+              DTS:DTSID="{0169DFFB-25EB-4E3C-BC48-EA9EF3D82F9E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="200"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="review_comment_title"
+              DTS:DTSID="{EC1EB13D-67CD-4F4A-B0EC-DE8A13D80ADC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="1000"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="review_comment_message"
+              DTS:DTSID="{8F3EC5D8-CBCD-4320-BF4A-7D379BDB5462}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="30"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="review_creation_date"
+              DTS:DTSID="{DACAC4E0-DA22-4769-90EC-FECEFF99424E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="30"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="review_answer_timestamp"
+              DTS:DTSID="{C3CF40E0-ED94-4C1E-BBC5-74941A9616EE}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -1167,6 +1315,389 @@
               endId="Package\Load stg_customers\OLE DB Destination.Inputs[OLE DB Destination Input]"
               name="Flat File Source Output"
               startId="Package\Load stg_customers\Flat File Source.Outputs[Flat File Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Load stg_geolocation"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{F59274F1-488F-49F4-945B-4686C3679E1C}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Load stg_geolocation"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Load stg_geolocation\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="14345"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load stg_geolocation\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[FF_Geolocation]"
+                  connectionManagerRefId="Package.ConnectionManagers[FF_Geolocation]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_zip_code_prefix&quot;]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_zip_code_prefix&quot;]"
+                      length="10"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_zip_code_prefix&quot;]"
+                      name="&quot;geolocation_zip_code_prefix&quot;"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_lat&quot;]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_lat&quot;]"
+                      length="50"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_lat&quot;]"
+                      name="&quot;geolocation_lat&quot;"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_lng&quot;]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_lng&quot;]"
+                      length="50"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_lng&quot;]"
+                      name="&quot;geolocation_lng&quot;"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_city&quot;]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_city&quot;]"
+                      length="100"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_city&quot;]"
+                      name="&quot;geolocation_city&quot;"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_state&quot;]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_state&quot;]"
+                      length="10"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_state&quot;]"
+                      name="&quot;geolocation_state&quot;"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_zip_code_prefix&quot;]"
+                      dataType="wstr"
+                      length="10"
+                      name="&quot;geolocation_zip_code_prefix&quot;" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_lat&quot;]"
+                      dataType="wstr"
+                      length="50"
+                      name="&quot;geolocation_lat&quot;" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_lng&quot;]"
+                      dataType="wstr"
+                      length="50"
+                      name="&quot;geolocation_lng&quot;" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_city&quot;]"
+                      dataType="wstr"
+                      length="100"
+                      name="&quot;geolocation_city&quot;" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[&quot;geolocation_state&quot;]"
+                      dataType="wstr"
+                      length="10"
+                      name="&quot;geolocation_state&quot;" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="65001"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load stg_geolocation\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[stg].[geolocation]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load stg_geolocation\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="{08C17B8E-F545-4184-B014-3CF938719379}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[localhost.OlistStaging]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[&quot;geolocation_zip_code_prefix&quot;]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="&quot;geolocation_zip_code_prefix&quot;"
+                      externalMetadataColumnId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_zip_code_prefix]"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_zip_code_prefix&quot;]" />
+                    <inputColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[&quot;geolocation_lat&quot;]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="&quot;geolocation_lat&quot;"
+                      externalMetadataColumnId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_lat]"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_lat&quot;]" />
+                    <inputColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[&quot;geolocation_lng&quot;]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="&quot;geolocation_lng&quot;"
+                      externalMetadataColumnId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_lng]"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_lng&quot;]" />
+                    <inputColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[&quot;geolocation_city&quot;]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="&quot;geolocation_city&quot;"
+                      externalMetadataColumnId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_city]"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_city&quot;]" />
+                    <inputColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[&quot;geolocation_state&quot;]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="&quot;geolocation_state&quot;"
+                      externalMetadataColumnId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_state]"
+                      lineageId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output].Columns[&quot;geolocation_state&quot;]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_zip_code_prefix]"
+                      dataType="wstr"
+                      length="10"
+                      name="geolocation_zip_code_prefix" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_lat]"
+                      dataType="wstr"
+                      length="50"
+                      name="geolocation_lat" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_lng]"
+                      dataType="wstr"
+                      length="50"
+                      name="geolocation_lng" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_city]"
+                      dataType="wstr"
+                      length="100"
+                      name="geolocation_city" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[geolocation_state]"
+                      dataType="wstr"
+                      length="10"
+                      name="geolocation_state" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load stg_geolocation\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg_geolocation\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg_geolocation\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg_geolocation\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Load stg_geolocation.Paths[Flat File Source Output]"
+              endId="Package\Load stg_geolocation\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Flat File Source Output"
+              startId="Package\Load stg_geolocation\Flat File Source.Outputs[Flat File Source Output]" />
           </paths>
         </pipeline>
       </DTS:ObjectData>
@@ -2511,6 +3042,465 @@
       </DTS:ObjectData>
     </DTS:Executable>
     <DTS:Executable
+      DTS:refId="Package\Load stg_Order_reviews"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{BA8A4FA6-1BCF-4D23-8205-3C057904079B}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Load stg_Order_reviews"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Load stg_Order_reviews\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="14345"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load stg_Order_reviews\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[FF_Order_reviews]"
+                  connectionManagerRefId="Package.ConnectionManagers[FF_Order_reviews]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_id]"
+                      length="50"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_id]"
+                      name="review_id"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[order_id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[order_id]"
+                      length="50"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[order_id]"
+                      name="order_id"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_score]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_score]"
+                      length="10"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_score]"
+                      name="review_score"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_comment_title]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_comment_title]"
+                      length="200"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_comment_title]"
+                      name="review_comment_title"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_comment_message]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_comment_message]"
+                      length="1000"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_comment_message]"
+                      name="review_comment_message"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_creation_date]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_creation_date]"
+                      length="30"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_creation_date]"
+                      name="review_creation_date"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_answer_timestamp]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_answer_timestamp]"
+                      length="30"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_answer_timestamp]"
+                      name="review_answer_timestamp"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_id]"
+                      dataType="wstr"
+                      length="50"
+                      name="review_id" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[order_id]"
+                      dataType="wstr"
+                      length="50"
+                      name="order_id" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_score]"
+                      dataType="wstr"
+                      length="10"
+                      name="review_score" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_comment_title]"
+                      dataType="wstr"
+                      length="200"
+                      name="review_comment_title" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_comment_message]"
+                      dataType="wstr"
+                      length="1000"
+                      name="review_comment_message" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_creation_date]"
+                      dataType="wstr"
+                      length="30"
+                      name="review_creation_date" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[review_answer_timestamp]"
+                      dataType="wstr"
+                      length="30"
+                      name="review_answer_timestamp" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="65001"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load stg_Order_reviews\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[stg].[order_reviews]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load stg_Order_reviews\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="{08C17B8E-F545-4184-B014-3CF938719379}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[localhost.OlistStaging]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[review_id]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="review_id"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_id]"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_id]" />
+                    <inputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[order_id]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="order_id"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[order_id]"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[order_id]" />
+                    <inputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[review_score]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="review_score"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_score]"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_score]" />
+                    <inputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[review_comment_title]"
+                      cachedDataType="wstr"
+                      cachedLength="200"
+                      cachedName="review_comment_title"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_comment_title]"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_comment_title]" />
+                    <inputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[review_comment_message]"
+                      cachedDataType="wstr"
+                      cachedLength="1000"
+                      cachedName="review_comment_message"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_comment_message]"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_comment_message]" />
+                    <inputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[review_creation_date]"
+                      cachedDataType="wstr"
+                      cachedLength="30"
+                      cachedName="review_creation_date"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_creation_date]"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_creation_date]" />
+                    <inputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[review_answer_timestamp]"
+                      cachedDataType="wstr"
+                      cachedLength="30"
+                      cachedName="review_answer_timestamp"
+                      externalMetadataColumnId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_answer_timestamp]"
+                      lineageId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output].Columns[review_answer_timestamp]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_id]"
+                      dataType="wstr"
+                      length="50"
+                      name="review_id" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[order_id]"
+                      dataType="wstr"
+                      length="50"
+                      name="order_id" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_score]"
+                      dataType="wstr"
+                      length="10"
+                      name="review_score" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_comment_title]"
+                      dataType="wstr"
+                      length="200"
+                      name="review_comment_title" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_comment_message]"
+                      dataType="wstr"
+                      length="1000"
+                      name="review_comment_message" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_creation_date]"
+                      dataType="wstr"
+                      length="30"
+                      name="review_creation_date" />
+                    <externalMetadataColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[review_answer_timestamp]"
+                      dataType="wstr"
+                      length="30"
+                      name="review_answer_timestamp" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load stg_Order_reviews\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load stg_Order_reviews\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load stg_Order_reviews\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load stg_Order_reviews\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Load stg_Order_reviews.Paths[Flat File Source Output]"
+              endId="Package\Load stg_Order_reviews\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Flat File Source Output"
+              startId="Package\Load stg_Order_reviews\Flat File Source.Outputs[Flat File Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
       DTS:refId="Package\Load stg_products"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Data Flow Task"
@@ -3423,6 +4413,22 @@
       </DTS:ObjectData>
     </DTS:Executable>
     <DTS:Executable
+      DTS:refId="Package\TRUNCATE stg_geolocation"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{ABF00A43-C207-4226-9CBF-890C994FC1A2}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="TRUNCATE stg_geolocation"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{08C17B8E-F545-4184-B014-3CF938719379}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE stg.geolocation;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
       DTS:refId="Package\Truncate stg_orders"
       DTS:CreationName="Microsoft.ExecuteSQLTask"
       DTS:Description="Execute SQL Task"
@@ -3468,6 +4474,22 @@
         <SQLTask:SqlTaskData
           SQLTask:Connection="{08C17B8E-F545-4184-B014-3CF938719379}"
           SQLTask:SqlStatementSource="TRUNCATE TABLE stg.order_payments;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Truncate stg_order_reviews"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{5D0842EA-BE29-4B68-82AC-42487C5E3461}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Truncate stg_order_reviews"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{08C17B8E-F545-4184-B014-3CF938719379}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE stg.order_reviews;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>
     <DTS:Executable
@@ -3545,6 +4567,38 @@
       DTS:ObjectName="Constraint 12"
       DTS:To="Package\Load stg_category_transalation" />
     <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 13]"
+      DTS:CreationName=""
+      DTS:DTSID="{9FB3365D-E8A4-4D54-93FB-C3839F9A157B}"
+      DTS:From="Package\Load stg_category_transalation"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 13"
+      DTS:To="Package\TRUNCATE stg_geolocation" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 14]"
+      DTS:CreationName=""
+      DTS:DTSID="{4F423AD1-C009-4A3D-A98C-832DD7AF6160}"
+      DTS:From="Package\TRUNCATE stg_geolocation"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 14"
+      DTS:To="Package\Load stg_geolocation" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 15]"
+      DTS:CreationName=""
+      DTS:DTSID="{9EF3E4BE-81DB-4CD0-904A-CB9E4F29CF33}"
+      DTS:From="Package\Load stg_geolocation"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 15"
+      DTS:To="Package\Truncate stg_order_reviews" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 16]"
+      DTS:CreationName=""
+      DTS:DTSID="{32995959-2AE4-4883-8A96-F20EB0E71B50}"
+      DTS:From="Package\Truncate stg_order_reviews"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 16"
+      DTS:To="Package\Load stg_Order_reviews" />
+    <DTS:PrecedenceConstraint
       DTS:refId="Package.PrecedenceConstraints[Constraint 2]"
       DTS:CreationName=""
       DTS:DTSID="{8BDFF1C6-DFA1-4ED7-8D79-B79A3D3F85F1}"
@@ -3620,29 +4674,29 @@
     design-time-name="Package">
     <LayoutInfo>
       <GraphLayout
-        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
           Size="176,42.6666666666667"
           Id="Package\Truncate stg_sellers"
-          TopLeft="14.1666666666667,5.50000000000004" />
+          TopLeft="31.5,5.49999999999993" />
         <NodeLayout
           Size="157.333333333334,42.6666666666667"
           Id="Package\Load stg_sellers"
-          TopLeft="23.5,108.166666666667" />
+          TopLeft="40.8333333333333,108.166666666666" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
-          TopLeft="102.166666666667,48.1666666666667">
+          TopLeft="119.5,48.1666666666666">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,60.0000000000001"
+              EndConnector="0,59.9999999999999"
               Start="0,0"
-              End="0,52.5000000000001">
+              End="0,52.4999999999999">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,52.5000000000001" />
+                    End="0,52.4999999999999" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -3654,21 +4708,21 @@
         <NodeLayout
           Size="193.333333333334,42.6666666666667"
           Id="Package\Truncate stg_customers"
-          TopLeft="5.50000000000003,210.833333333334" />
+          TopLeft="22.8333333333334,210.833333333333" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
-          TopLeft="102.166666666667,150.833333333333">
+          TopLeft="119.5,150.833333333333">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,60.0000000000001"
+              EndConnector="0,59.9999999999998"
               Start="0,0"
-              End="0,52.5000000000001">
+              End="0,52.4999999999998">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,52.5000000000001" />
+                    End="0,52.4999999999998" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -3680,10 +4734,192 @@
         <NodeLayout
           Size="176,42.6666666666667"
           Id="Package\Load stg_customers"
-          TopLeft="14.1666666666667,313.5" />
+          TopLeft="31.5,313.499999999999" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 2]"
-          TopLeft="102.166666666667,253.5">
+          TopLeft="119.5,253.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,59.9999999999999"
+              Start="0,0"
+              End="0,52.4999999999999">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.4999999999999" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="203.333333333334,42.6666666666667"
+          Id="Package\Truncate stg_orders"
+          TopLeft="17.8333333333334,416.166666666666" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 3]"
+          TopLeft="119.5,356.166666666666">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,59.9999999999998"
+              Start="0,0"
+              End="0,52.4999999999998">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.4999999999998" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="156,42.6666666666667"
+          Id="Package\Load stg_orders"
+          TopLeft="41.5000000000001,518.833333333332" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 4]"
+          TopLeft="119.5,458.833333333333">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,59.9999999999998"
+              Start="0,0"
+              End="0,52.4999999999998">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.4999999999998" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="200.666666666667,42.6666666666667"
+          Id="Package\Truncate stg_order_items"
+          TopLeft="19.1666666666667,621.499999999999" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 5]"
+          TopLeft="119.5,561.499999999999">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,59.9999999999999"
+              Start="0,0"
+              End="0,52.4999999999999">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.4999999999999" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="182.666666666667,42.6666666666667"
+          Id="Package\Load stg_order_items"
+          TopLeft="28.1666666666668,724.166666666665" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 6]"
+          TopLeft="119.5,664.166666666666">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,59.9999999999999"
+              Start="0,0"
+              End="0,52.4999999999999">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.4999999999999" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="221.333333333334,42.6666666666667"
+          Id="Package\Truncate stg_order_payments"
+          TopLeft="8.83333333333343,826.833333333332" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 7]"
+          TopLeft="119.5,766.833333333332">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,59.9999999999999"
+              Start="0,0"
+              End="0,52.4999999999999">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.4999999999999" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="204,42.6666666666667"
+          Id="Package\Load stg_order_payments"
+          TopLeft="17.5000000000001,929.499999999999" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 8]"
+          TopLeft="119.5,869.499999999999">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,60"
+              Start="0,0"
+              End="0,52.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="185.333333333334,42.6666666666667"
+          Id="Package\Truncate stg_products"
+          TopLeft="26.8333333333335,1032.16666666667" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 9]"
+          TopLeft="119.5,972.166666666665">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -3704,277 +4940,23 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="203.333333333334,42.6666666666667"
-          Id="Package\Truncate stg_orders"
-          TopLeft="19.9999991059303,392.73683779309" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 3]"
-          TopLeft="102.166666666667,356.166666666667">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="19.4999991059303,36.5701711264232"
-              Start="0,0"
-              End="19.4999991059303,29.0701711264232">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,14.2850855632116" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,14.2850855632116"
-                    Point2="0,18.2850855632116"
-                    Point3="4,18.2850855632116" />
-                  <mssgle:LineSegment
-                    End="15.4999991059303,18.2850855632116" />
-                  <mssgle:CubicBezierSegment
-                    Point1="15.4999991059303,18.2850855632116"
-                    Point2="19.4999991059303,18.2850855632116"
-                    Point3="19.4999991059303,22.2850855632116" />
-                  <mssgle:LineSegment
-                    End="19.4999991059303,29.0701711264232" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="156,42.6666666666667"
-          Id="Package\Load stg_orders"
-          TopLeft="18.7499991618097,482.087714407611" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 4]"
-          TopLeft="121.666665772597,435.403504459757">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-24.9166666107873,46.6842099478537"
-              Start="0,0"
-              End="-24.9166666107873,39.1842099478537">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,19.3421049739268" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,19.3421049739268"
-                    Point2="0,23.3421049739268"
-                    Point3="-4,23.3421049739268" />
-                  <mssgle:LineSegment
-                    End="-20.9166666107873,23.3421049739268" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-20.9166666107873,23.3421049739268"
-                    Point2="-24.9166666107873,23.3421049739268"
-                    Point3="-24.9166666107873,27.3421049739268" />
-                  <mssgle:LineSegment
-                    End="-24.9166666107873,39.1842099478537" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="200.666666666667,42.6666666666667"
-          Id="Package\Truncate stg_order_items"
-          TopLeft="18.7499991618097,572.807012630687" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 5]"
-          TopLeft="96.7499991618097,524.754381074277">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="22.3333333333333,48.0526315564099"
-              Start="0,0"
-              End="22.3333333333333,40.5526315564099">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,20.0263157782049" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,20.0263157782049"
-                    Point2="0,24.0263157782049"
-                    Point3="4,24.0263157782049" />
-                  <mssgle:LineSegment
-                    End="18.3333333333333,24.0263157782049" />
-                  <mssgle:CubicBezierSegment
-                    Point1="18.3333333333333,24.0263157782049"
-                    Point2="22.3333333333333,24.0263157782049"
-                    Point3="22.3333333333333,28.0263157782049" />
-                  <mssgle:LineSegment
-                    End="22.3333333333333,40.5526315564099" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="182.666666666667,42.6666666666667"
-          Id="Package\Load stg_order_items"
-          TopLeft="24.3749989103527,690.842100049486" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 6]"
-          TopLeft="117.395832369415,615.473679297354">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,75.3684207521319"
-              Start="0,0"
-              End="0,67.8684207521319">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,67.8684207521319" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="221.333333333334,42.6666666666667"
-          Id="Package\Truncate stg_order_payments"
-          TopLeft="323.749985527248,8.21052622563952" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 7]"
-          TopLeft="144.819443354797,690.842100049486">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="186.930542172451,-639.964907157179"
-              Start="0,0"
-              End="186.930542172451,-632.464907157179">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,-173.899026415824" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,-173.899026415824"
-                    Point2="0,-177.899026415824"
-                    Point3="4,-177.899026415824" />
-                  <mssgle:LineSegment
-                    End="182.930542172451,-177.899026415824" />
-                  <mssgle:CubicBezierSegment
-                    Point1="182.930542172451,-177.899026415824"
-                    Point2="186.930542172451,-177.899026415824"
-                    Point3="186.930542172451,-181.899026415824" />
-                  <mssgle:LineSegment
-                    End="186.930542172451,-632.464907157179" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="204,42.6666666666667"
-          Id="Package\Load stg_order_payments"
-          TopLeft="353.749984186143,97.1578936700676" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 8]"
-          TopLeft="469.97220774947,50.8771928923062">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-14.2222235633268,46.2807007777614"
-              Start="0,0"
-              End="-14.2222235633268,38.7807007777614">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,14.7115751948366" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,14.7115751948366"
-                    Point2="0,18.7115751948366"
-                    Point3="-4,18.7115751948366" />
-                  <mssgle:LineSegment
-                    End="-10.2222235633268,18.7115751948366" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-10.2222235633268,18.7115751948366"
-                    Point2="-14.2222235633268,18.7115751948366"
-                    Point3="-14.2222235633268,22.7115751948366" />
-                  <mssgle:LineSegment
-                    End="-14.2222235633268,38.7807007777614" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="185.333333333334,42.6666666666667"
-          Id="Package\Truncate stg_products"
-          TopLeft="368.749983515591,197.736839934152" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 9]"
-          TopLeft="458.5833171842,139.824560336734">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,57.9122795974174"
-              Start="0,0"
-              End="0,50.4122795974174">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,50.4122795974174" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
           Size="166.666666666667,42.6666666666667"
           Id="Package\Load stg_products"
-          TopLeft="359.374983934686,314.052628130712" />
+          TopLeft="36.1666666666668,1134.83333333333" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 10]"
-          TopLeft="461.416650182258,240.403506600818">
+          TopLeft="119.5,1074.83333333333">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-18.7083329142383,73.6491215298932"
+              EndConnector="0,60.0000000000002"
               Start="0,0"
-              End="-18.7083329142383,66.1491215298932">
+              End="0,52.5000000000002">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,32.8245607649466" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,32.8245607649466"
-                    Point2="0,36.8245607649466"
-                    Point3="-4,36.8245607649466" />
-                  <mssgle:LineSegment
-                    End="-14.7083329142383,36.8245607649466" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-14.7083329142383,36.8245607649466"
-                    Point2="-18.7083329142383,36.8245607649466"
-                    Point3="-18.7083329142383,40.8245607649466" />
-                  <mssgle:LineSegment
-                    End="-18.7083329142383,66.1491215298932" />
+                    End="0,52.5000000000002" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -3986,33 +4968,21 @@
         <NodeLayout
           Size="196.666666666667,42.6666666666667"
           Id="Package\Truncate stg_category_translation"
-          TopLeft="354.374984158204,400.999996146089" />
+          TopLeft="21.1666666666668,1237.5" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 11]"
-          TopLeft="442.708317268019,356.719294797378">
+          TopLeft="119.5,1177.5">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="10.0000002235174,44.2807013487111"
+              EndConnector="0,59.9999999999998"
               Start="0,0"
-              End="10.0000002235174,36.7807013487111">
+              End="0,52.4999999999998">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,18.1403506743555" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,18.1403506743555"
-                    Point2="0,22.1403506743555"
-                    Point3="4,22.1403506743555" />
-                  <mssgle:LineSegment
-                    End="6.00000022351742,22.1403506743555" />
-                  <mssgle:CubicBezierSegment
-                    Point1="6.00000022351742,22.1403506743555"
-                    Point2="10.0000002235174,22.1403506743555"
-                    Point3="10.0000002235174,26.1403506743555" />
-                  <mssgle:LineSegment
-                    End="10.0000002235174,36.7807013487111" />
+                    End="0,52.4999999999998" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -4024,33 +4994,173 @@
         <NodeLayout
           Size="228,42.6666666666667"
           Id="Package\Load stg_category_transalation"
-          TopLeft="353.124984214083,483.842101048648" />
+          TopLeft="5.50000000000016,1340.16666666667" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 12]"
-          TopLeft="452.708317491537,443.666662812756">
+          TopLeft="119.5,1280.16666666667">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="14.4166667225459,40.1754382358915"
+              EndConnector="0,60.0000000000002"
               Start="0,0"
-              End="14.4166667225459,32.6754382358915">
+              End="0,52.5000000000002">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,16.0877191179458" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,16.0877191179458"
-                    Point2="0,20.0877191179458"
-                    Point3="4,20.0877191179458" />
+                    End="0,52.5000000000002" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="220.666666666667,42.6666666666667"
+          Id="Package\TRUNCATE stg_geolocation"
+          TopLeft="746.906216856559,509.622813816353" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 13]"
+          TopLeft="156.166666666667,1340.16666666667">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="665.628439078781,-787.877186183646"
+              Start="0,0"
+              End="665.628439078781,-780.377186183646">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
                   <mssgle:LineSegment
-                    End="10.4166667225459,20.0877191179458" />
+                    End="0,-389.825766666328" />
                   <mssgle:CubicBezierSegment
-                    Point1="10.4166667225459,20.0877191179458"
-                    Point2="14.4166667225459,20.0877191179458"
-                    Point3="14.4166667225459,24.0877191179458" />
+                    Point1="0,-389.825766666328"
+                    Point2="0,-393.825766666328"
+                    Point3="4,-393.825766666328" />
                   <mssgle:LineSegment
-                    End="14.4166667225459,32.6754382358915" />
+                    End="661.628439078781,-393.825766666328" />
+                  <mssgle:CubicBezierSegment
+                    Point1="661.628439078781,-393.825766666328"
+                    Point2="665.628439078781,-393.825766666328"
+                    Point3="665.628439078781,-397.825766666328" />
+                  <mssgle:LineSegment
+                    End="665.628439078781,-780.377186183646" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="181.333333333334,42.6666666666667"
+          Id="Package\Load stg_geolocation"
+          TopLeft="767.968715669123,599.05702330031" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 14]"
+          TopLeft="892.683994634337,552.28948048302">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-34.0486122985473,46.76754281729"
+              Start="0,0"
+              End="-34.0486122985473,39.26754281729">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14.9090125128096" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.9090125128096"
+                    Point2="0,18.9090125128096"
+                    Point3="-4,18.9090125128096" />
+                  <mssgle:LineSegment
+                    End="-30.0486122985473,18.9090125128096" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-30.0486122985473,18.9090125128096"
+                    Point2="-34.0486122985473,18.9090125128096"
+                    Point3="-34.0486122985473,22.9090125128096" />
+                  <mssgle:LineSegment
+                    End="-34.0486122985473,39.26754281729" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="212,42.6666666666667"
+          Id="Package\Truncate stg_order_reviews"
+          TopLeft="772.656215459575,702.543864269308" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 15]"
+          TopLeft="858.63538233579,641.723689966977">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="20.0208331237856,60.8201743023315"
+              Start="0,0"
+              End="20.0208331237856,53.3201743023315">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,26.4100871511657" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,26.4100871511657"
+                    Point2="0,30.4100871511657"
+                    Point3="4,30.4100871511657" />
+                  <mssgle:LineSegment
+                    End="16.0208331237856,30.4100871511657" />
+                  <mssgle:CubicBezierSegment
+                    Point1="16.0208331237856,30.4100871511657"
+                    Point2="20.0208331237856,30.4100871511657"
+                    Point3="20.0208331237856,34.4100871511657" />
+                  <mssgle:LineSegment
+                    End="20.0208331237856,53.3201743023315" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="196,42.6666666666667"
+          Id="Package\Load stg_Order_reviews"
+          TopLeft="873.489555498431,812.587716762778" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 16]"
+          TopLeft="878.656215459575,745.210530935975">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="92.8333400388556,67.3771858268035"
+              Start="0,0"
+              End="92.8333400388556,59.8771858268035">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,29.6885929134017" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,29.6885929134017"
+                    Point2="0,33.6885929134017"
+                    Point3="4,33.6885929134017" />
+                  <mssgle:LineSegment
+                    End="88.8333400388556,33.6885929134017" />
+                  <mssgle:CubicBezierSegment
+                    Point1="88.8333400388556,33.6885929134017"
+                    Point2="92.8333400388556,33.6885929134017"
+                    Point3="92.8333400388556,37.6885929134017" />
+                  <mssgle:LineSegment
+                    End="92.8333400388556,59.8771858268035" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -4480,6 +5590,120 @@
   </TaskHost>
   <PipelineComponentMetadata
     design-time-name="Package\Load stg_category_transalation\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Load stg_geolocation">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="154.666666666667,42"
+          Id="Package\Load stg_geolocation\Flat File Source"
+          TopLeft="383.499988734722,20.1666662494342" />
+        <NodeLayout
+          Size="174.666666666667,42.6666666666667"
+          Id="Package\Load stg_geolocation\OLE DB Destination"
+          TopLeft="370.499989122153,144.499995857477" />
+        <EdgeLayout
+          Id="Package\Load stg_geolocation.Paths[Flat File Source Output]"
+          TopLeft="459.333322261771,62.1666662494342">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,82.3333296080431"
+              Start="0,0"
+              End="0,74.8333296080431">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,74.8333296080431" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Load stg_geolocation\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Load stg_Order_reviews">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="154.666666666667,42.6666666666667"
+          Id="Package\Load stg_Order_reviews\Flat File Source"
+          TopLeft="307.999990820885,57.9999982714654" />
+        <NodeLayout
+          Size="174.666666666667,42.6666666666667"
+          Id="Package\Load stg_Order_reviews\OLE DB Destination"
+          TopLeft="361.99998921156,232.999993056059" />
+        <EdgeLayout
+          Id="Package\Load stg_Order_reviews.Paths[Flat File Source Output]"
+          TopLeft="385.333324154218,100.666664938132">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="63.9999983906746,132.333328117927"
+              Start="0,0"
+              End="63.9999983906746,124.833328117927">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,62.1666640589635" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,62.1666640589635"
+                    Point2="0,66.1666640589635"
+                    Point3="4,66.1666640589635" />
+                  <mssgle:LineSegment
+                    End="59.9999983906746,66.1666640589635" />
+                  <mssgle:CubicBezierSegment
+                    Point1="59.9999983906746,66.1666640589635"
+                    Point2="63.9999983906746,66.1666640589635"
+                    Point3="63.9999983906746,70.1666640589635" />
+                  <mssgle:LineSegment
+                    End="63.9999983906746,124.833328117927" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Load stg_Order_reviews\OLE DB Destination">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
